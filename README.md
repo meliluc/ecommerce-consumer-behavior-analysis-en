@@ -1,4 +1,6 @@
 
+![E-commerce Consumer Behavior Analysis](assets/cover.webp)
+
 # E-commerce Consumer Behavior Analysis
 
 **BUSINESS INTELLIGENCE | CASE STUDY 01**
